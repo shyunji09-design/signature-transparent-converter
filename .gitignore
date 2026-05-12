@@ -1,0 +1,26 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 서명 이미지 (개인정보)
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.PNG
+
+# 출력 폴더
+서명_투명배경/
+서명_법연(2022)/
+
+# 기타
+테스트_투명확인.png
+process_signatures.py
